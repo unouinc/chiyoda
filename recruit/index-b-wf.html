@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow"><title>採用トップ B案 — 千代田興業 採用サイト WF</title>
+<style>
+/* UNOU WF base styles — 1440px fixed, achromatic, real-DOM (Figma import safe) */
+:root{--ink:#1a1a1a;--gray-1:#f5f5f5;--gray-2:#e4e4e4;--gray-3:#c9c9c9;--gray-4:#8a8a8a;--line:#d0d0d0;--dark:#3a3a3a;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{width:1440px;min-width:1440px;}
+  body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:#fff;line-height:1.8;-webkit-font-smoothing:antialiased;}
+  section{background:#fff;border-bottom:1px solid var(--line);width:1440px;position:relative;padding:72px 120px;}
+  .eyebrow{font-size:12px;letter-spacing:.2em;color:var(--gray-4);text-transform:uppercase;margin-bottom:16px;font-weight:600;}
+  h1{font-size:38px;line-height:1.5;letter-spacing:.02em;font-weight:700;}
+  h2{font-size:26px;line-height:1.6;letter-spacing:.02em;font-weight:700;margin-bottom:16px;}
+  h3{font-size:18px;font-weight:700;line-height:1.5;}
+  p.body{font-size:15px;color:#333;}
+  .ph{background:var(--gray-1);border:1px dashed var(--gray-3);display:flex;align-items:center;justify-content:center;color:var(--gray-4);font-size:12px;letter-spacing:.1em;}
+  .hd{width:1440px;background:#fff;border-bottom:1px solid var(--line);height:80px;display:flex;align-items:center;padding:0 40px;}
+  .hd .logo{display:flex;align-items:center;gap:10px;margin-right:auto;}
+  .hd .wm{font-size:14px;font-weight:700;letter-spacing:.12em;line-height:1.1;}
+  .hd .wm small{display:block;font-size:8px;font-weight:600;letter-spacing:.18em;color:var(--gray-4);}
+  .hd nav{display:flex;gap:34px;margin-right:32px;}
+  .hd nav a{font-size:13.5px;font-weight:600;letter-spacing:.04em;}
+  .hd nav a.on{border-bottom:2px solid var(--ink);padding-bottom:4px;}
+  .hd .btn{background:var(--dark);color:#fff;font-size:13px;font-weight:600;height:40px;padding:0 24px;display:flex;align-items:center;border-radius:3px;}
+  .crumb{font-size:11px;color:var(--gray-4);letter-spacing:.06em;margin-bottom:24px;}
+  .hero{padding:56px 120px 64px;background:var(--gray-1);}
+  .hero .lead{font-size:16px;color:#333;margin-top:20px;line-height:2;max-width:720px;}
+  .subnav{display:flex;gap:0;margin-top:36px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .subnav a{font-size:13px;font-weight:600;letter-spacing:.04em;padding:14px 28px 14px 0;color:var(--gray-4);}
+  .subnav a.on{color:var(--ink);}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  .card{border:1px solid var(--line);background:#fff;position:relative;}
+  .card .c-img{height:200px;border:none;border-bottom:1px dashed var(--gray-3);}
+  .card .c-body{padding:22px 24px 26px;}
+  .card .c-en{font-size:11px;letter-spacing:.14em;color:var(--gray-4);font-weight:600;}
+  .card h3{margin:4px 0 8px;}
+  .card p{font-size:13px;color:#444;line-height:1.8;}
+  .cir{position:absolute;right:20px;bottom:20px;width:36px;height:36px;border:1px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;}
+  .facts{display:flex;gap:20px;}
+  .fact{flex:1;border:1px solid var(--line);padding:28px 24px;text-align:center;}
+  .fact b{font-size:36px;font-weight:700;}
+  .fact b small{font-size:14px;margin-left:2px;}
+  .fact span{display:block;font-size:11px;color:var(--gray-4);letter-spacing:.06em;margin-top:4px;}
+  .msg-grid{display:grid;grid-template-columns:440px 1fr;gap:72px;align-items:start;}
+  .msg-img{height:560px;}
+  .msg-title{font-size:30px;font-weight:700;line-height:1.6;margin-bottom:28px;}
+  .msg-body p{font-size:15px;color:#333;line-height:2.1;margin-bottom:22px;}
+  .sign{margin-top:36px;display:flex;align-items:center;gap:16px;}
+  .sign .s-img{width:160px;height:48px;}
+  .sign span{font-size:13px;color:#444;line-height:1.5;}
+  .mvv{border-top:1px solid var(--ink);padding:44px 0;display:grid;grid-template-columns:260px 1fr;gap:48px;}
+  .mvv:last-child{border-bottom:1px solid var(--ink);}
+  .mvv .m-en{font-size:34px;font-weight:700;letter-spacing:.04em;line-height:1.2;}
+  .mvv .m-jp{font-size:12px;color:var(--gray-4);letter-spacing:.12em;margin-top:6px;}
+  .mvv .m-st{font-size:24px;font-weight:700;line-height:1.7;margin-bottom:14px;}
+  .mvv .m-body{font-size:14.5px;color:#333;line-height:2;max-width:720px;}
+  .vals{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:8px;}
+  .val{border:1px solid var(--line);padding:24px 26px;}
+  .val b{display:block;font-size:17px;font-weight:700;margin-bottom:6px;}
+  .val p{font-size:13px;color:#444;line-height:1.8;}
+  .tl{position:relative;margin-top:40px;padding-left:200px;}
+  .tl .line{position:absolute;left:160px;top:0;bottom:0;width:1px;background:var(--ink);}
+  .ev{position:relative;display:grid;grid-template-columns:1fr 360px;gap:40px;padding-bottom:56px;}
+  .ev .yr{position:absolute;left:-200px;top:0;width:120px;text-align:right;font-size:22px;font-weight:700;letter-spacing:.04em;}
+  .ev .dot{position:absolute;left:-46px;top:12px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--ink);}
+  .ev h3{margin-bottom:8px;}
+  .ev p{font-size:14px;color:#444;line-height:1.9;}
+  .ev .e-img{height:220px;}
+  .chap{font-size:12px;letter-spacing:.16em;color:var(--gray-4);font-weight:600;margin:8px 0 28px -40px;}
+  .profile{width:100%;border-collapse:collapse;}
+  .profile th,.profile td{border-bottom:1px solid var(--line);padding:18px 12px;text-align:left;font-size:14px;vertical-align:top;}
+  .profile th{width:220px;color:var(--gray-4);font-weight:600;letter-spacing:.04em;}
+  .profile tr:first-child th,.profile tr:first-child td{border-top:1px solid var(--ink);}
+  .map{height:400px;margin-top:28px;}
+  .join{background:var(--gray-1);}
+  .join-in{display:grid;grid-template-columns:1fr auto;align-items:center;gap:40px;}
+  .join-btn{border:1px solid var(--ink);padding:16px 48px;font-size:14px;letter-spacing:.12em;font-weight:600;white-space:nowrap;background:#fff;}
+  .other{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px;}
+  .oth{position:relative;height:140px;background:var(--gray-3);border:1px dashed var(--gray-4);display:flex;align-items:center;padding:0 28px;}
+  .oth .shade{position:absolute;inset:0;background:rgba(30,30,30,.45);}
+  .oth .inner{position:relative;color:#fff;}
+  .oth .en{font-size:12px;letter-spacing:.14em;}
+  .oth .jp{font-size:17px;font-weight:700;margin-top:2px;}
+  .oth .cirw{position:absolute;right:22px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:1.5px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+  .slider{width:1440px;overflow:hidden;border-bottom:1px solid var(--line);background:#fff;padding:0;}
+  .slider .track{display:flex;gap:12px;width:2400px;margin-left:-160px;}
+  .slider .ph{width:380px;height:260px;flex:none;}
+  .slider .tag{position:absolute;right:40px;top:16px;font-size:11px;color:var(--gray-4);letter-spacing:.14em;}
+  .ft{width:1440px;background:var(--dark);color:#fff;padding:56px 120px 40px;}
+  .ft .nav{display:flex;gap:32px;margin-bottom:32px;}
+  .ft .nav a{font-size:13px;font-weight:600;letter-spacing:.04em;}
+  a{color:inherit;text-decoration:none;}
+  a.blk{display:block;}
+  .ft .copy{font-size:11px;color:#bbb;letter-spacing:.04em;}
+  a{color:inherit;text-decoration:none;}
+  a.blk{display:block;}
+
+  .kv{width:1440px;height:720px;background:var(--gray-3);border-bottom:1px solid var(--line);position:relative;display:flex;align-items:center;padding:0 120px;}
+  .kv .dark{position:absolute;left:0;top:0;bottom:0;width:55%;background:rgba(20,20,20,.55);}
+  .kv .phl{position:absolute;right:40px;bottom:32px;color:#fff;font-size:12px;letter-spacing:.14em;}
+  .kv .copy{position:relative;color:#fff;max-width:900px;}
+  .kv h1{font-size:64px;line-height:1.3;letter-spacing:.01em;color:#fff;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;}
+  .kv .lead{font-size:20px;line-height:1.8;margin-top:44px;color:#e6e6e6;letter-spacing:.04em;}
+  .kv .scroll{position:absolute;left:120px;bottom:32px;color:#fff;font-size:11px;letter-spacing:.2em;}
+  .btnline{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--ink);padding:14px 32px;font-size:13px;font-weight:600;letter-spacing:.1em;background:#fff;margin-top:8px;}
+  .btnline.w{border-color:#fff;color:#fff;background:transparent;}
+  .sechead{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:36px;}
+  .sechead .en{font-size:44px;font-weight:700;letter-spacing:.02em;line-height:1.1;}
+  .sechead .jp{font-size:13px;color:var(--gray-4);margin-top:8px;letter-spacing:.1em;}
+  .lead2{font-size:15px;line-height:2;color:#333;max-width:760px;}
+  .newslist{border-top:1px solid var(--ink);}
+  .newslist a{display:grid;grid-template-columns:120px 100px 1fr 40px;align-items:center;gap:24px;padding:20px 8px;border-bottom:1px solid var(--line);font-size:14px;}
+  .newslist .d{font-size:12px;color:var(--gray-4);letter-spacing:.06em;}
+  .chip{display:inline-block;background:var(--gray-2);font-size:10px;letter-spacing:.08em;padding:3px 10px;text-align:center;}
+  .mvvband{background:var(--dark);color:#fff;}
+  .mvvband .eyebrow{color:#aaa;}
+  .mvvband .m{font-size:36px;font-weight:700;line-height:1.6;margin:8px 0 12px;}
+  .mvvband .v{font-size:26px;font-weight:700;line-height:1.6;margin:8px 0 12px;}
+  .mvvband .n{font-size:12px;color:#bbb;letter-spacing:.06em;}
+  .mvvband .btnline{border-color:#fff;color:#fff;background:transparent;}
+  .bento{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:330px 330px;gap:20px;}
+  .bento .card:first-child{grid-row:1/3;}
+  .bento .card .c-img{height:170px;}
+  .bento .card p{padding-right:44px;}
+  .bento .card:first-child .c-img{height:440px;}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);}
+  .step{padding:28px 24px;border-right:1px solid var(--line);}
+  .step:last-child{border-right:none;}
+  .step .no{font-size:12px;letter-spacing:.14em;color:var(--gray-4);font-weight:600;}
+  .step b{display:block;font-size:17px;margin:6px 0 8px;}
+  .step p{font-size:13px;color:#444;line-height:1.8;}
+  .flow{display:flex;align-items:center;gap:0;margin-top:24px;}
+  .flow .box{flex:1;border:1.5px solid var(--ink);padding:18px 16px;text-align:center;font-size:14px;font-weight:700;}
+  .flow .box small{display:block;font-size:11px;color:var(--gray-4);font-weight:400;margin-top:4px;}
+  .flow .arr{width:40px;display:flex;justify-content:center;}
+  .spec{width:100%;border-collapse:collapse;margin-top:24px;}
+  .spec th,.spec td{border-bottom:1px solid var(--line);padding:14px 12px;font-size:14px;text-align:left;vertical-align:top;}
+  .spec th{width:200px;color:var(--gray-4);font-weight:600;}
+  .spec tr:first-child th,.spec tr:first-child td{border-top:1px solid var(--ink);}
+  .clients{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;}
+  .clients .ph{height:80px;}
+  .form{max-width:760px;}
+  .form .row{margin-bottom:22px;}
+  .form label{display:block;font-size:13px;font-weight:600;margin-bottom:8px;}
+  .form label small{font-size:10px;color:#fff;background:var(--dark);padding:2px 6px;margin-left:8px;letter-spacing:.08em;}
+  .form .in{border:1px solid var(--gray-3);height:44px;background:#fff;}
+  .form .ta{border:1px solid var(--gray-3);height:160px;background:#fff;}
+  .form .sel{border:1px solid var(--gray-3);height:44px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-size:13px;color:var(--gray-4);}
+  .form .chk{display:flex;gap:10px;align-items:center;font-size:13px;}
+  .form .chk i{width:16px;height:16px;border:1px solid var(--ink);display:inline-block;}
+  .submit{background:var(--dark);color:#fff;font-size:14px;font-weight:600;letter-spacing:.12em;padding:18px 0;width:320px;text-align:center;border-radius:3px;margin-top:8px;}
+  .ft .cols{display:grid;grid-template-columns:260px repeat(4,1fr);gap:32px;margin-bottom:40px;}
+  .ft .cols b{display:block;font-size:13px;font-weight:700;margin-bottom:12px;letter-spacing:.06em;}
+  .ft .cols a{display:block;font-size:12px;color:#ccc;line-height:2.2;}
+  .ft .cols .co{font-size:12px;color:#ccc;line-height:1.9;}
+  .ft .bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #555;padding-top:20px;}
+  .ft .bottom .links a{font-size:11px;color:#bbb;margin-right:20px;}
+  .article{max-width:800px;}
+  .article h2{font-size:22px;margin:40px 0 12px;}
+  .article p{font-size:15px;line-height:2;color:#333;margin-bottom:20px;}
+  .article .ph{height:400px;margin:24px 0;}
+  .pager{display:flex;justify-content:space-between;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:18px 0;margin-top:48px;font-size:13px;font-weight:600;}
+  .tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-bottom:32px;}
+  .tabs a{padding:12px 24px;font-size:13px;font-weight:600;color:var(--gray-4);}
+  .tabs a.on{color:var(--ink);border-bottom:2px solid var(--ink);}
+  .cta2{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .cta2 .box{border:1px solid var(--ink);padding:40px 36px;background:#fff;position:relative;}
+  .cta2 .box h3{font-size:22px;margin:6px 0 10px;}
+  .cta2 .box p{font-size:13px;color:#444;line-height:1.8;max-width:420px;}
+  .cta2 .box .btnline{margin-top:20px;}
+  .prep{min-height:480px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+  .prep h1{font-size:32px;}
+  .prep p{font-size:14px;color:var(--gray-4);margin-top:12px;}
+
+
+  .hd .rc{font-size:11px;color:var(--gray-4);letter-spacing:.08em;margin-left:14px;border-left:1px solid var(--line);padding-left:14px;}
+  .kv h1{font-size:64px;}
+  .val{border:1px solid var(--line);padding:28px 28px;}
+  .val b{display:block;font-size:20px;margin-bottom:8px;}
+  .val p{font-size:13.5px;color:#444;line-height:1.9;}
+  .num{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  .num .fact b{font-size:40px;}
+  .job{border:1px solid var(--line);display:grid;grid-template-columns:320px 1fr;gap:0;margin-bottom:20px;}
+  .job .ph{height:240px;border:none;border-right:1px dashed var(--gray-3);}
+  .job .jb{padding:28px 32px;position:relative;}
+  .job .jb h3{font-size:22px;margin:4px 0 10px;}
+  .job .jb p{font-size:14px;color:#444;line-height:1.9;}
+  .job .jb .chips{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;}
+  .day{display:grid;grid-template-columns:120px 1fr;gap:20px;border-top:1px solid var(--line);padding:18px 0;}
+  .day:last-child{border-bottom:1px solid var(--line);}
+  .day b{font-size:16px;letter-spacing:.04em;}
+  .day p{font-size:14px;color:#444;line-height:1.8;}
+  .faq{border-top:1px solid var(--ink);}
+  .faq .q{border-bottom:1px solid var(--line);padding:22px 8px;display:grid;grid-template-columns:40px 1fr 30px;gap:16px;font-size:15px;font-weight:600;}
+  .faq .a{font-size:14px;color:#444;line-height:1.9;padding:0 8px 22px 64px;border-bottom:1px solid var(--line);}
+  .req{width:100%;border-collapse:collapse;}
+  .req th,.req td{border-bottom:1px solid var(--line);padding:16px 12px;text-align:left;font-size:14px;vertical-align:top;}
+  .req th{width:200px;color:var(--gray-4);font-weight:600;}
+  .req tr:first-child th,.req tr:first-child td{border-top:1px solid var(--ink);}
+  .entrybar{width:1440px;background:var(--dark);color:#fff;padding:40px 120px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);}
+  .entrybar b{font-size:22px;}
+  .entrybar span{font-size:13px;color:#ccc;margin-left:16px;}
+  .entrybar a{background:#fff;color:var(--ink);padding:16px 40px;font-size:14px;font-weight:600;letter-spacing:.1em;border-radius:3px;}
+  .interview{max-width:800px;}
+  .interview h2{font-size:22px;margin:40px 0 12px;}
+  .interview p{font-size:15px;line-height:2.1;color:#333;margin-bottom:20px;}
+  .interview .ph{height:440px;margin:24px 0;}
+  .qa{font-size:13px;color:var(--gray-4);letter-spacing:.1em;margin-bottom:6px;font-weight:600;}
+  .prof{display:grid;grid-template-columns:440px 1fr;gap:56px;align-items:end;}
+  .prof .ph{height:520px;}
+  .prof .nm{font-size:30px;font-weight:700;margin:8px 0;}
+  .prof .meta{font-size:13px;color:var(--gray-4);letter-spacing:.06em;}
+
+  .kvb{width:1440px;height:860px;background:var(--gray-3);border-bottom:1px solid var(--line);position:relative;overflow:hidden;}
+  .kvb .shade{position:absolute;left:0;top:0;bottom:0;width:58%;background:rgba(20,20,20,.6);}
+  .kvb .copy{position:absolute;left:120px;top:200px;color:#fff;}
+  .kvb .copy h1{font-size:68px;line-height:1.45;color:#fff;letter-spacing:.04em;}
+  .kvb .copy p{font-size:18px;line-height:2;color:#e6e6e6;margin-top:36px;max-width:640px;}
+  .kvb .strip{position:absolute;left:0;right:0;bottom:0;height:150px;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);}
+  .kvb .strip div{border-right:1px solid var(--line);padding:30px 32px;}
+  .kvb .strip div:last-child{border-right:none;}
+  .kvb .strip span{display:block;font-size:12px;color:var(--gray-4);letter-spacing:.08em;}
+  .kvb .strip b{font-size:38px;font-weight:700;line-height:1.3;}
+  .kvb .strip b small{font-size:15px;margin-left:3px;}
+  .reason{display:grid;grid-template-columns:120px 1fr 520px;gap:48px;align-items:center;border-top:1px solid var(--ink);padding:44px 0;}
+  .reason .n{font-size:64px;font-weight:700;line-height:1;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;}
+  .reason h3{font-size:30px;line-height:1.5;margin-bottom:12px;}
+  .reason p{font-size:15px;line-height:2;color:#333;}
+  .reason .ph{height:260px;}
+  .door{border:1px solid var(--ink);background:#fff;display:block;}
+  .door .ph{height:300px;border:none;border-bottom:1px dashed var(--gray-3);}
+  .door .b{padding:28px 28px 30px;}
+  .door h3{font-size:26px;margin:4px 0 10px;}
+  .door p{font-size:13.5px;line-height:1.9;color:#444;}
+  .door dl{display:grid;grid-template-columns:84px 1fr;border-top:1px solid var(--line);margin-top:18px;}
+  .door dt,.door dd{font-size:13px;padding:10px 0;border-bottom:1px solid var(--line);}
+  .door dt{color:var(--gray-4);font-weight:600;}
+  .door dd{font-weight:700;}
+  .cmp{width:100%;border-collapse:collapse;table-layout:fixed;}
+  .cmp th,.cmp td{border-bottom:1px solid var(--line);padding:20px 20px;text-align:left;font-size:14.5px;line-height:1.9;vertical-align:top;}
+  .cmp thead th{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-size:13px;letter-spacing:.06em;}
+  .cmp tbody th{color:var(--gray-4);font-weight:600;font-size:13px;}
+  .cmp td.me{background:var(--gray-1);font-weight:700;}
+  .road{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);}
+  .road div{padding:28px 22px;border-right:1px solid var(--line);}
+  .road div:last-child{border-right:none;}
+  .road .t{font-size:12px;letter-spacing:.12em;color:var(--gray-4);font-weight:600;}
+  .road b{display:block;font-size:18px;margin:6px 0 8px;}
+  .road p{font-size:13px;line-height:1.8;color:#444;}
+  .voice{border:1px solid var(--line);background:#fff;display:block;}
+  .voice .ph{height:340px;border:none;border-bottom:1px dashed var(--gray-3);}
+  .voice .b{padding:24px 26px 28px;}
+  .voice .q{font-size:19px;font-weight:700;line-height:1.7;}
+  .voice .m{font-size:12px;color:var(--gray-4);letter-spacing:.06em;margin-top:12px;}
+</style></head><body>
+<div class="hd">
+  <a class="logo" href="index-b-wf.html"><img src="../assets/logo.png" alt="千代田興業株式会社" style="height:44px;width:auto;display:block;"><span class="rc">RECRUIT</span></a>
+  <nav><a href="#reasons">選ぶ理由</a><a href="work-wf.html">仕事を知る</a><a href="people-wf.html">人を知る</a><a href="environment-wf.html">環境を知る</a><a href="entry-wf.html">募集要項</a></nav>
+  <a class="btn" href="entry-wf.html">エントリー</a>
+</div>
+<div class="kvb">
+  <span style="position:absolute;right:40px;top:28px;color:#333;font-size:12px;letter-spacing:.14em;">PHOTO（特殊車両の前に立つ20〜30代の社員3〜4名・全幅）</span>
+  <div class="shade"></div>
+  <div class="copy">
+    <p class="crumb" style="color:#ccc;margin-bottom:32px;">TOP &nbsp;-&nbsp; 採用</p>
+    <h1>なくてはならない仕事を、<br>顔の見える仲間と。</h1>
+    <p>製鉄所、食品、まち、羽田。止められない現場を、85年支えてきました。大きな会社ではありません。そのぶん、任される仕事と、隣にいる先輩の顔が、はっきり見える会社です。</p>
+  </div>
+  <div class="strip">
+    <div><span>年間休日</span><b>◯◯◯<small>日</small></b></div>
+    <div><span>月給（ドライバー・入社1年目の例）</span><b>◯◯<small>万円〜</small></b></div>
+    <div><span>未経験で入社した社員（構内物流）</span><b>約9<small>割</small></b></div>
+    <div><span>平均勤続年数</span><b>◯◯<small>年</small></b></div>
+    <div><span>転勤</span><b>なし</b></div>
+  </div>
+</div>
+
+<section id="reasons">
+  <div class="sechead"><div><p class="eyebrow">Three Reasons</p><div class="en">THREE REASONS</div><div class="jp">千代田興業を選ぶ、3つの理由</div></div></div>
+  <a class="reason" href="../corporate/business-wf.html"><div class="n">01</div><div><h3>なくてはならない仕事</h3><p>製鉄所の操業、食品の原料、まちの道路と下水、羽田の駐車場。止まると困る現場を、同じ場所で60年以上任されています。景気や流行で仕事がなくなる会社ではありません。</p></div><div class="ph">PHOTO（製鉄所構内を走る車両）</div></a>
+  <a class="reason" href="work-wf.html"><div class="n">02</div><div><h3>ここにしかない仕事</h3><p>お客様の業務に合わせてつくった特殊車両。強力吸引車などの専用車両。毎日ちがう車を預かる羽田のパーキング。荷物の個数や時間に追われる運転とは、ちがう仕事です。</p></div><div class="ph">PHOTO（特殊車両・運転席）</div></a>
+  <a class="reason" href="people-wf.html" style="border-bottom:1px solid var(--ink);"><div class="n">03</div><div><h3>顔の見える仲間</h3><p>従業員は約170名。入社したら、先輩が隣に乗って教えます。「怖い人が多そう」と思って入った社員が、「いい人ばかりだった」と言う会社です。</p></div><div class="ph">PHOTO（朝礼・点呼で話す社員）</div></a>
+</section>
+
+<section style="background:var(--gray-1);">
+  <div class="sechead"><div><p class="eyebrow">Find Your Work</p><div class="en">FIND YOUR WORK</div><div class="jp">3つの入口から、仕事を探す</div></div><a class="btnline" href="entry-wf.html">募集要項をすべて見る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></a></div>
+  <div class="grid3">
+    <a class="door" href="work-wf.html"><div class="ph">PHOTO（特殊車両・タンクローリー）</div><div class="b"><div class="c-en">DRIVE</div><h3>運転する</h3><p>製鉄所構内の運搬、液体食品原料のタンクローリー、産業廃棄物の収集運搬。大型・特殊車両を任されます。</p><dl><dt>勤務地</dt><dd>川崎・千葉・君津</dd><dt>月給</dt><dd>◯◯万円〜（要確認）</dd><dt>休日</dt><dd>年間◯◯◯日（要確認）</dd><dt>免許</dt><dd>大型（取得支援あり）</dd></dl><div style="margin-top:20px;font-size:13px;font-weight:600;letter-spacing:.08em;display:flex;align-items:center;gap:10px;">この仕事を知る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></div></div></a>
+    <a class="door" href="work-wf.html"><div class="ph">PHOTO（強力吸引車と作業）</div><div class="b"><div class="c-en">MAINTAIN</div><h3>現場を整える</h3><p>製鉄所や発電所の設備、まちの道路・下水を、専用車両で清掃・メンテナンス。未経験から技術と資格が身につきます。</p><dl><dt>勤務地</dt><dd>川崎・千葉</dd><dt>月給</dt><dd>◯◯万円〜（要確認）</dd><dt>休日</dt><dd>年間◯◯◯日（要確認）</dd><dt>免許</dt><dd>普通免許・未経験可</dd></dl><div style="margin-top:20px;font-size:13px;font-weight:600;letter-spacing:.08em;display:flex;align-items:center;gap:10px;">この仕事を知る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></div></div></a>
+    <a class="door" href="work-wf.html"><div class="ph">PHOTO（羽田・エイトパーキング）</div><div class="b"><div class="c-en">WELCOME</div><h3>お客様を迎える</h3><p>羽田空港を利用するお客様の車を預かり、送迎します。旅の最初と最後を受け持つ、車と接客が好きな人の仕事です。</p><dl><dt>勤務地</dt><dd>羽田</dd><dt>月給</dt><dd>◯◯万円〜（要確認）</dd><dt>休日</dt><dd>年間◯◯◯日（要確認）</dd><dt>免許</dt><dd>普通免許</dd></dl><div style="margin-top:20px;font-size:13px;font-weight:600;letter-spacing:.08em;display:flex;align-items:center;gap:10px;">この仕事を知る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></div></div></a>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px;">
+    <a href="entry-wf.html" style="display:grid;grid-template-columns:1fr 24px;align-items:center;border:1px solid var(--line);background:#fff;padding:22px 26px;"><div><div class="c-en">MECHANIC</div><div style="font-size:17px;font-weight:700;margin-top:2px;">整備士｜自社の整備工場で、大型・特殊車両を支える</div></div><span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></span></a>
+    <a href="entry-wf.html" style="display:grid;grid-template-columns:1fr 24px;align-items:center;border:1px solid var(--line);background:#fff;padding:22px 26px;"><div><div class="c-en">CORPORATE</div><div style="font-size:17px;font-weight:700;margin-top:2px;">事務・配車｜現場を後ろから支える</div></div><span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></span></a>
+  </div>
+</section>
+
+<section>
+  <div style="display:grid;grid-template-columns:340px 1fr;gap:64px;align-items:start;">
+    <div>
+      <p class="eyebrow">Compare</p>
+      <h2 style="font-size:36px;line-height:1.4;">大きな会社と、<br>比べている方へ。</h2>
+      <p class="lead2" style="margin-top:18px;">名前を知っている会社のほうが、安心だと思います。それでも千代田興業で働く人がいる理由を、正直に並べました。</p>
+      <a class="btnline" href="environment-wf.html" style="margin-top:28px;">数字と制度をすべて見る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></a>
+    </div>
+    <table class="cmp">
+      <thead><tr><th style="width:140px;"></th><th style="width:270px;">大きな会社（一般的な例）</th><th>千代田興業</th></tr></thead>
+      <tbody>
+        <tr><th>会社の大きさ</th><td>全国に拠点。誰もが名前を知っている</td><td class="me">従業員約170名。知名度は及びません。創業85年、同じ現場で60年以上</td></tr>
+        <tr><th>勤務地</th><td>配属先しだい。異動や出張がある場合も</td><td class="me">応募した拠点で働く。転勤なし</td></tr>
+        <tr><th>仕事の中身</th><td>全国で標準化された業務</td><td class="me">現場に合わせてつくった車両と手順。ここでしか乗れない車両がある</td></tr>
+        <tr><th>誰と働くか</th><td>配属されるまで分からない</td><td class="me">応募の前に現場を見学し、一緒に働く人に会える</td></tr>
+        <tr><th>給与・休日</th><td>年収例や年間休日を公開</td><td class="me">千代田も数字で公開します。月給◯◯万円〜／年間休日◯◯◯日／有給取得率57%</td></tr>
+        <tr><th>選考</th><td>複数回の面接</td><td class="me">面接は1回。結果は◯日以内にお伝えします（要確認）</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section style="background:var(--gray-1);">
+  <div class="sechead"><div><p class="eyebrow">People</p><div class="en">PEOPLE</div><div class="jp">顔の見える仲間｜20〜40代の社員に聞きました</div></div><a class="btnline" href="people-wf.html">人をもっと知る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></a></div>
+  <div class="grid3">
+    <a class="voice" href="people-detail-wf.html"><div class="ph">PHOTO（人物A・30代・運転席）</div><div class="b"><div class="q">「前は、毎日ちがう道を、時間に追われて走っていました。」</div><div class="m">運転する｜構内物流｜入社◯年目・前職：長距離ドライバー</div></div></a>
+    <a class="voice" href="people-detail-wf.html"><div class="ph">PHOTO（人物B・20代・現場）</div><div class="b"><div class="q">「怖い人が多いと思っていたら、いい人ばかりでした。」</div><div class="m">現場を整える｜環境整備｜入社◯年目・前職：建設</div></div></a>
+    <a class="voice" href="people-detail-wf.html"><div class="ph">PHOTO（人物C・30代・パーキング）</div><div class="b"><div class="q">「『また来るね』と言われると、疲れが飛びます。」</div><div class="m">お客様を迎える｜パーキング｜入社◯年目・前職：飲食</div></div></a>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><div><p class="eyebrow">Roadmap</p><div class="en">ROADMAP</div><div class="jp">未経験から、任されるまで</div></div><a class="btnline" href="work-wf.html">育成の流れを見る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></a></div>
+  <div class="road">
+    <div><span class="t">入社〜◯日</span><b>安全教育</b><p>座学と構内ルール。まず安全から。</p></div>
+    <div><span class="t">〜◯ヶ月</span><b>先輩の添乗</b><p>先輩が隣に乗って、現場ごとの手順を教えます。</p></div>
+    <div><span class="t">〜◯ヶ月</span><b>資格取得</b><p>大型免許など。費用は会社が支援（範囲は要確認）。</p></div>
+    <div><span class="t">◯ヶ月〜</span><b>独り立ち</b><p>担当の車両と現場を持ちます。</p></div>
+    <div><span class="t">その先</span><b>教える側へ</b><p>技術を次の人に伝え、会社の仕組みにします。</p></div>
+  </div>
+</section>
+
+<section style="background:var(--gray-1);">
+  <div style="display:grid;grid-template-columns:340px 1fr;gap:64px;align-items:start;">
+    <div>
+      <p class="eyebrow">Q&amp;A</p>
+      <h2 style="font-size:40px;line-height:1.3;">よくある質問</h2>
+      <p class="lead2" style="margin-top:18px;">応募の前に気になることに、事実でお答えします。</p>
+      <a class="btnline" href="environment-wf.html#faq" style="margin-top:28px;">Q&amp;Aをすべて見る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></a>
+    </div>
+    <div style="border-top:1px solid var(--ink);background:#fff;"><a href="environment-wf.html#faq" style="display:grid;grid-template-columns:36px 1fr 24px;gap:12px;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line);font-size:15px;font-weight:600;"><span class="c-en" style="font-size:14px;">Q</span><span>大きな会社と比べて、給与や休みはどうですか？</span><span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></span></a><a href="environment-wf.html#faq" style="display:grid;grid-template-columns:36px 1fr 24px;gap:12px;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line);font-size:15px;font-weight:600;"><span class="c-en" style="font-size:14px;">Q</span><span>怖い人はいませんか？</span><span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></span></a><a href="environment-wf.html#faq" style="display:grid;grid-template-columns:36px 1fr 24px;gap:12px;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line);font-size:15px;font-weight:600;"><span class="c-en" style="font-size:14px;">Q</span><span>仕事がなくなることはありませんか？</span><span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></span></a><a href="environment-wf.html#faq" style="display:grid;grid-template-columns:36px 1fr 24px;gap:12px;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line);font-size:15px;font-weight:600;"><span class="c-en" style="font-size:14px;">Q</span><span>大型免許がなくても応募できますか？</span><span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></span></a><a href="environment-wf.html#faq" style="display:grid;grid-template-columns:36px 1fr 24px;gap:12px;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line);font-size:15px;font-weight:600;"><span class="c-en" style="font-size:14px;">Q</span><span>製鉄所の構内は、危なくないですか？</span><span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></span></a></div>
+  </div>
+</section>
+
+<section>
+  <div class="cta2">
+    <div class="box"><p class="eyebrow">Site Visit</p><h3>まず、現場を見に来てください。</h3><p>応募の前に、車両の助手席に乗ったり、働いている人と話したりできます。合わないと思ったら、そこでやめて構いません。（要確認）</p><a class="btnline" href="entry-wf.html">見学・同乗体験を申し込む <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></a></div>
+    <div class="box" style="background:var(--dark);color:#fff;border-color:var(--dark);"><p class="eyebrow" style="color:#aaa;">Entry</p><h3>エントリー</h3><p style="color:#ddd;">面接は1回。未経験の方も歓迎です。まずは話を聞いてみたい、でも構いません。</p><a class="btnline w" href="entry-wf.html">募集要項を見る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#ffffff" stroke-width="1.5"/></svg></a></div>
+  </div>
+</section>
+<div class="ft">
+  <div class="cols">
+    <div><img src="../assets/logo.png" alt="千代田興業株式会社" style="height:40px;width:auto;display:block;"><div class="co" style="margin-top:14px;"><b style="margin-bottom:4px;">千代田興業株式会社 採用サイト</b>〒210-0013<br>神奈川県川崎市川崎区新川通10-8<br>TEL 044-244-4101</div></div>
+    <div><b>採用サイト</b><a href="work-wf.html">仕事を知る</a><a href="people-wf.html">人を知る（CHIYODA WAY）</a><a href="environment-wf.html">環境を知る</a><a href="entry-wf.html">募集要項・エントリー</a></div>
+    <div><b>コーポレートサイト</b><a href="../corporate/company-wf.html">企業情報</a><a href="../corporate/business-wf.html">事業紹介</a><a href="../corporate/culture-wf.html">組織風土</a><a href="../corporate/news-wf.html">ROAD TO 100th</a></div>
+    <div><b>お問い合わせ</b><a href="entry-wf.html">採用に関するお問い合わせ</a><a href="../corporate/contact-wf.html">お問い合わせ（コーポレート）</a></div>
+    <div></div>
+  </div>
+  <div class="bottom"><div class="links"><a href="../corporate/privacy-wf.html">プライバシーポリシー</a><a href="../corporate/index-wf.html">コーポレートサイトへ</a></div><p class="copy">©2026 CHIYODA KOGYO CO., LTD.</p></div>
+</div>
+</body></html>
