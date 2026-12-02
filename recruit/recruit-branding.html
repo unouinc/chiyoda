@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=1280">
+<title>採用ブランド設計（仮説）｜千代田興業</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#2A3A4D;--navy2:#1E3A5F;--ink:#1F2933;--sec:#4B5563;--gray:#6B7280;--line:#D6DAE0;--card:#F5F6F8;--red:#C0392B;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#e9ebee;font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;padding:32px 0;}
+.slide{width:1280px;height:720px;background:#fff;margin:0 auto 32px;position:relative;padding:56px 80px 56px;overflow:hidden;}
+.slide.navy{background:var(--navy);color:#fff;}
+.no{font-size:11px;letter-spacing:.3em;color:var(--navy2);margin-bottom:6px;font-weight:700;}
+.no span{margin-left:14px;letter-spacing:.12em;color:var(--gray);font-weight:400;}
+h2{font-size:25px;font-weight:700;letter-spacing:.03em;line-height:1.4;margin-bottom:8px;}
+.lead{font-size:13px;color:var(--sec);line-height:1.8;}
+.foot{position:absolute;right:80px;bottom:22px;font-size:10px;color:#9aa3ad;letter-spacing:.08em;}
+.foot b{font-weight:400;margin-left:14px;}
+.concl{position:absolute;left:80px;right:80px;bottom:48px;background:var(--card);padding:12px 18px;font-size:13px;line-height:1.75;}
+.concl b{color:var(--navy2);}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;border:1px solid var(--navy2);color:var(--navy2);padding:0 8px;margin-left:10px;vertical-align:4px;letter-spacing:.06em;background:#fff;}
+.tag.g{border-color:var(--gray);color:var(--gray);}
+.cover h1{font-size:40px;line-height:1.55;letter-spacing:.06em;margin:150px 0 22px;}
+.cover p{font-size:14px;color:#c9d3df;line-height:1.9;}
+.cover .meta{position:absolute;left:80px;bottom:56px;font-size:12px;color:#9fb0c3;letter-spacing:.08em;}
+table{width:100%;border-collapse:collapse;font-size:12px;}
+th,td{border:1px solid var(--line);padding:7px 10px;vertical-align:top;line-height:1.6;text-align:left;}
+thead th{background:var(--card);font-size:11.5px;color:var(--gray);font-weight:700;text-align:center;vertical-align:middle;}
+tbody th{background:var(--card);font-weight:700;}
+td.c{text-align:center;vertical-align:middle;font-size:15px;font-weight:700;color:var(--navy2);}
+td.s,.s{color:var(--sec);}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
+.box{border:1px solid var(--line);padding:14px 18px;background:#fff;}
+.box.f{background:var(--card);}
+.box h3{font-size:15px;margin-bottom:6px;line-height:1.5;}
+.box p,.box li{font-size:12.5px;line-height:1.75;color:var(--sec);}
+.box ul{padding-left:17px;}
+.lab{display:inline-block;font-size:10px;font-weight:700;color:var(--gray);border:1px solid var(--line);background:#fff;padding:0 6px;margin-right:6px;letter-spacing:.06em;vertical-align:2px;}
+.num{display:inline-block;width:20px;height:20px;line-height:18px;text-align:center;border:1px solid var(--navy2);color:var(--navy2);font-size:11px;font-weight:700;margin-right:8px;vertical-align:1px;}
+.src{font-size:10.5px;color:#8a94a0;line-height:1.6;margin-top:8px;}
+.b{color:var(--ink);font-weight:700;}
+/* 8因子 */
+.f8{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;margin-top:12px;height:452px;}
+.fq{border:1px solid var(--line);display:flex;flex-direction:column;}
+.fq .hd{background:var(--card);border-bottom:1px solid var(--line);padding:5px 12px;font-size:12px;font-weight:700;}
+.fq .hd small{font-weight:400;color:var(--gray);margin-left:6px;font-size:10.5px;letter-spacing:.06em;}
+.fr{display:grid;grid-template-columns:72px 1fr 46px;border-bottom:1px solid var(--line);flex:1;}
+.fr:last-child{border-bottom:none;}
+.fr .k{padding:7px 8px;font-size:12px;font-weight:700;border-right:1px solid var(--line);display:flex;align-items:center;}
+.fr ul{padding:6px 8px 6px 22px;font-size:11px;line-height:1.6;color:var(--sec);}
+.fr ul b{color:var(--ink);font-weight:700;margin-right:3px;}
+.fr .r{border-left:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;color:var(--navy2);}
+.fr .r.lo{color:#9aa3ad;font-size:11px;}
+/* matrix */
+.mx th.ax{width:200px;background:#fff;font-size:13.5px;vertical-align:middle;}
+.mx td{font-size:12px;}
+.mx td.pol{font-size:13.5px;font-weight:700;color:var(--ink);vertical-align:middle;}
+/* map */
+.map{position:absolute;left:80px;top:150px;width:600px;height:470px;}
+.pt{position:absolute;transform:translate(-50%,-50%);font-size:11.5px;line-height:1.45;text-align:center;color:var(--gray);white-space:nowrap;}
+.pt i{display:block;width:12px;height:12px;border-radius:50%;background:#B8C0CA;margin:0 auto 4px;}
+.pt.af{color:var(--red);font-weight:700;font-size:13px;}
+.pt.af i{background:var(--red);width:16px;height:16px;}
+.pt.bf{color:var(--ink);}
+.pt.bf i{background:#fff;border:1.5px dashed var(--ink);width:16px;height:16px;}
+.side{position:absolute;left:720px;right:80px;top:150px;}
+.side .box{margin-bottom:10px;padding:11px 16px;}
+.side .box h3{font-size:13.5px;margin-bottom:3px;}
+.side .box p,.side .box li{font-size:11.8px;line-height:1.7;}
+/* message */
+.stmt{border:1px solid var(--ink);padding:16px 22px;margin-top:12px;font-size:16px;line-height:1.95;font-weight:500;}
+.stmt b{border-bottom:2px solid var(--navy2);}
+.mrow{display:grid;grid-template-columns:36px 400px 1fr;gap:16px;padding:12px 4px;border-bottom:1px solid var(--line);align-items:center;}
+.mrow .n{font-weight:700;color:var(--navy2);font-size:14px;}
+.mrow .m{font-size:20px;font-weight:700;line-height:1.5;}
+.mrow p{font-size:12px;line-height:1.7;color:var(--sec);}
+.msg{border-top:1px solid var(--ink);margin-top:14px;}
+/* flow */
+.flow{display:flex;align-items:stretch;gap:0;margin-top:18px;}
+.flow .st{flex:1;border:1px solid var(--line);padding:14px 16px;}
+.flow .st h3{font-size:14.5px;margin-bottom:6px;}
+.flow .st p{font-size:12px;line-height:1.7;color:var(--sec);}
+.flow .ar{width:34px;display:flex;align-items:center;justify-content:center;}
+.venn text{font-family:"Noto Sans JP",sans-serif;}
+</style>
+</head>
+<body>
+
+<!-- 00 表紙 -->
+<div class="slide navy cover">
+  <h1>採用ブランド設計<br>誰に、何を、なぜ千代田か</h1>
+  <p>採用サイトの情報設計とメッセージを決めるための分析資料です。<br>ターゲットの意思決定マトリクス、8因子分析（千代田・採用競合）、ポジショニングの順に整理しました。<br>評価はすべて仮説です。撮影日の取材と、いただくデータで更新していきます。</p>
+  <div class="meta">千代田興業株式会社 御中　｜　unou inc.　｜　2026.12.02　仮説 v1</div>
+</div>
+
+<!-- 01 位置づけ -->
+<div class="slide">
+  <div class="no">01<span>この資料の位置づけ</span></div>
+  <h2>応募の入口を増やす前に、受け皿で「選ばれる理由」をそろえる</h2>
+  <p class="lead">Indeed PLUS・リファラル・援護課など入口は1月から広がります。どの入口から来た人も最後は採用サイトと募集要項を見て、他社と比べて決めます。<br>今回の採用ブランド設計は、その受け皿で何を約束するかを決める工程です。</p>
+  <div class="flow">
+    <div class="st"><span class="tag g" style="margin:0 0 8px;">今後</span><h3>入口を増やす</h3><p>Indeed PLUS（1月からスモールスタート）<br>リファラル制度の改定（1月の経営方針説明で告知）<br>地方協力本部 援護課への求人登録<br>地域フライヤー・SNS・CHIYODA WAY</p></div>
+    <div class="ar"><svg width="26" height="20" viewBox="0 0 26 20"><line x1="0" y1="10" x2="16" y2="10" stroke="#6B7280" stroke-width="1.5"/><polygon points="16,4 26,10 16,16" fill="#6B7280"/></svg></div>
+    <div class="st" style="border-color:var(--navy2);"><span class="tag" style="margin:0 0 8px;">今回のスコープ</span><h3>受け皿に集約する</h3><p>採用サイト（7ページ）と募集要項で<br>「誰に・何を・なぜ千代田か」を一貫させる<br>求人原稿・面接トーク・リファラル文面も<br>同じ言葉で書けるようにする</p></div>
+    <div class="ar"><svg width="26" height="20" viewBox="0 0 26 20"><line x1="0" y1="10" x2="16" y2="10" stroke="#6B7280" stroke-width="1.5"/><polygon points="16,4 26,10 16,16" fill="#6B7280"/></svg></div>
+    <div class="st"><span class="tag g" style="margin:0 0 8px;">並行</span><h3>応募・面接で決めきる</h3><p>1回面接で早く合格を出す（実績あり）<br>面接マニュアルとターゲット別の口説きトーク<br>現場見学・同乗体験の受け入れ</p></div>
+  </div>
+  <div class="concl"><b>この資料で決めたいこと：</b>① 誰に選ばれたいか（ターゲット）　② 比べられたときに何で勝つか（ポジション）　③ 採用サイトのどこで、それを見せるか（情報設計）</div>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>01</b></div>
+</div>
+
+<!-- 02 アプローチ1 -->
+<div class="slide">
+  <div class="no">02<span>アプローチの考え方 1</span></div>
+  <h2>人が組織を選ぶ理由｜集団凝集性理論</h2>
+  <p class="lead">集団凝集性とは、人を集団に引きつけ、とどまらせる力のこと（レオン・フェスティンガーらが定義）。採用に置き換えると「この会社に入りたい」と感じる力です。<br>その強さは、会社の何に惹かれるかで決まります。集団凝集性の考え方を採用に当てはめると、惹かれる理由は4つに整理できます。</p>
+  <div class="g2" style="margin-top:18px;grid-template-rows:auto auto;gap:12px;">
+    <div class="box"><h3><span class="num">1</span>目標｜どこを目指す会社か</h3><p>会社の基盤、理念や戦略。「この会社の行き先に乗りたい」と思えるか。</p></div>
+    <div class="box"><h3><span class="num">3</span>人材｜誰と働くか</h3><p>組織の風土、一緒に働く人。「この人たちと働きたい」と思えるか。</p></div>
+    <div class="box"><h3><span class="num">2</span>活動｜どんな事業・仕事か</h3><p>事業の意義や強み、仕事の中身。「この仕事をしたい」と思えるか。</p></div>
+    <div class="box"><h3><span class="num">4</span>条件｜どんな待遇・環境か</h3><p>給与や休み、制度、働く場所。「この条件なら安心して働ける」と思えるか。</p></div>
+  </div>
+  <div class="concl">4つのうち<b>どれで惹きつけるかを決めること</b>が、採用ブランド設計の出発点です。4つすべてで勝つ必要はなく、ターゲットが重視していて、千代田が強いところに絞ります。</div>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>02</b></div>
+</div>
+
+<!-- 03 アプローチ2 -->
+<div class="slide">
+  <div class="no">03<span>アプローチの考え方 2</span></div>
+  <h2>どこで勝つか｜ポジショニング理論</h2>
+  <p class="lead">ポーターに代表される「競合より有利な位置に自社を置く」考え方を採用に当てはめます。<br>ターゲットが重視していて、自社が強く、競合が弱い。この3つが重なる場所が、採用で取るべきポジションです。</p>
+  <svg class="venn" width="560" height="400" viewBox="0 0 560 400" style="position:absolute;left:80px;top:205px;">
+    <circle cx="200" cy="150" r="125" fill="#1E3A5F" fill-opacity=".07" stroke="#1E3A5F" stroke-width="1.2"/>
+    <circle cx="360" cy="150" r="125" fill="#1E3A5F" fill-opacity=".07" stroke="#1E3A5F" stroke-width="1.2"/>
+    <circle cx="280" cy="270" r="125" fill="#1E3A5F" fill-opacity=".07" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="150" y="110" font-size="14" font-weight="700" fill="#1F2933" text-anchor="middle">ターゲットが</text><text x="150" y="130" font-size="14" font-weight="700" fill="#1F2933" text-anchor="middle">重視している</text>
+    <text x="410" y="110" font-size="14" font-weight="700" fill="#1F2933" text-anchor="middle">自社が</text><text x="410" y="130" font-size="14" font-weight="700" fill="#1F2933" text-anchor="middle">強い</text>
+    <text x="280" y="330" font-size="14" font-weight="700" fill="#1F2933" text-anchor="middle">競合が弱い</text>
+    <text x="280" y="196" font-size="13" font-weight="700" fill="#1E3A5F" text-anchor="middle">取るべき</text><text x="280" y="214" font-size="13" font-weight="700" fill="#1E3A5F" text-anchor="middle">ポジション</text>
+  </svg>
+  <div style="position:absolute;left:700px;right:80px;top:215px;">
+    <div class="box" style="margin-bottom:12px;"><h3>強いのに選ばれない、を防ぐ</h3><p>自社の強みでも、ターゲットが重視していなければ応募の決め手になりません。重視されていても、競合も同じことを言えるなら差になりません。</p></div>
+    <div class="box" style="margin-bottom:12px;"><h3>並ぶ軸と、抜け出す軸</h3><p>競合と並べる軸は「比較の土俵に上がる入口」に使い、競合が言えない軸で差をつけます。</p></div>
+    <p class="src">※ 自社の内側の資源から強みを考える資源ベース理論（バーニー）とは出発点が逆です。今回は8因子で千代田の資源も確かめたうえで、外から見た位置を決めます。</p>
+  </div>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>03</b></div>
+</div>
+
+<!-- 04 アプローチ3 -->
+<div class="slide">
+  <div class="no">04<span>アプローチの考え方 3</span></div>
+  <h2>分析から情報設計まで</h2>
+  <p class="lead">4つのステップで、ターゲットの判断軸から採用サイトの構成までをつなげます。仮説を早く立て、インタビューとデータで書き換えていきます。</p>
+  <div class="flow" style="margin-top:22px;">
+    <div class="st"><h3><span class="num">1</span>意思決定マトリクス</h3><p>ターゲットごとに、転職で重視する判断軸を3つ選び、訴求方針と根拠を決める</p></div>
+    <div class="ar"><svg width="26" height="20" viewBox="0 0 26 20"><line x1="0" y1="10" x2="16" y2="10" stroke="#6B7280" stroke-width="1.5"/><polygon points="16,4 26,10 16,16" fill="#6B7280"/></svg></div>
+    <div class="st"><h3><span class="num">2</span>8因子分析</h3><p>千代田と採用競合を、同じ物差し（4観点×2因子）で事実ベースに棚卸しする</p></div>
+    <div class="ar"><svg width="26" height="20" viewBox="0 0 26 20"><line x1="0" y1="10" x2="16" y2="10" stroke="#6B7280" stroke-width="1.5"/><polygon points="16,4 26,10 16,16" fill="#6B7280"/></svg></div>
+    <div class="st"><h3><span class="num">3</span>ポジショニングマップ</h3><p>ターゲットに共通して重い2軸で、競合の中での今の認識と目指す認識を置く</p></div>
+    <div class="ar"><svg width="26" height="20" viewBox="0 0 26 20"><line x1="0" y1="10" x2="16" y2="10" stroke="#6B7280" stroke-width="1.5"/><polygon points="16,4 26,10 16,16" fill="#6B7280"/></svg></div>
+    <div class="st"><h3><span class="num">4</span>情報設計</h3><p>取るポジションの柱でサイトマップとトップの構成を組み、メッセージを置く</p></div>
+  </div>
+  <div class="g2" style="margin-top:22px;">
+    <div class="box f"><h3>インプット</h3><ul><li>経営陣との定例・千葉視察（10/29）での聞き取り</li><li>社員インタビュー5名（8月）と統合分析</li><li>求人原稿・応募状況・面接の実績</li><li>競合の求人（Indeed等に掲載中のもの）</li></ul></div>
+    <div class="box f"><h3>進め方</h3><ul><li>仮説を立てる（本資料）</li><li>撮影日（12/15〜17）の取材で確かめる</li><li>いただくデータで更新し、採用サイトのデザインに落とす</li></ul></div>
+  </div>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>04</b></div>
+</div>
+
+<!-- 05 ターゲット像 -->
+<div class="slide">
+  <div class="no">05<span>ターゲット像</span><span class="tag">仮説</span></div>
+  <h2>誰に選ばれたいか：経験ドライバーと、未経験から始めたい人</h2>
+  <p class="lead">優先度の高い募集（千葉構内の大型ドライバー、浮島のタンクローリー、パーキング）から逆算した2つの型です。判断軸が違うため、マトリクスは型ごとに分けます。</p>
+  <div class="g2" style="margin-top:12px;">
+    <div class="box"><h3>T1｜運転経験のある転職者<span class="tag">優先</span></h3>
+      <ul><li><span class="b">いま：</span>20〜40代。長距離・地場配送・ダンプなどで大型車を運転している</li><li><span class="b">見るところ：</span>月給と手当、拘束時間と休み、会社の先行き</li><li><span class="b">合わないサイン：</span>とにかく稼ぎたい（歩合・長距離志向）</li><li><span class="b">刺さる話：</span>製鉄所の操業に組み込まれた仕事、特殊車両を任される、帰りが読める</li><li><span class="b">職種：</span>ドライバー・オペレーター（千葉構内・バルク・産廃）</li></ul></div>
+    <div class="box"><h3>T2｜未経験から始めたい人</h3>
+      <ul><li><span class="b">いま：</span>20〜30代。飲食・販売・工場・施工など。立ち仕事や不規則なシフトに疲れている</li><li><span class="b">見るところ：</span>育ててもらえるか、続けられるか、どんな人がいるか</li><li><span class="b">合わないサイン：</span>ルールや手順を守るのが苦手</li><li><span class="b">刺さる話：</span>先輩の添乗で覚える、資格を会社負担で取れる、新人を迎える風土</li><li><span class="b">職種：</span>環境整備・構内作業、パーキング、免許取得からのドライバー</li></ul></div>
+  </div>
+  <table style="margin-top:12px;">
+    <tbody>
+      <tr><th style="width:150px;">どの型にも必要なこと</th><td class="s">派手さより、確実さを選ぶ人。当たり前のことを毎日やり切れる／仲間や次の人のことを考えて動ける／目立たなくても役に立つことを喜べる（社員インタビューで共通した価値観）</td></tr>
+      <tr><th>今回は対象外</th><td class="s">新卒・事務職の本格採用、柏のリーダー層（拠点方針が決まってから）。退職自衛官は入口（援護課）として別に扱い、メッセージはT1に寄せる</td></tr>
+    </tbody>
+  </table>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>05</b></div>
+</div>
+
+<!-- 06 マトリクス T1 -->
+<div class="slide">
+  <div class="no">06<span>意思決定マトリクス｜T1 運転経験のある転職者</span><span class="tag">仮説</span></div>
+  <h2>経験ドライバーは「収入」「時間と休み」「会社の先行き」で比べる</h2>
+  <p class="lead">千葉構内では同じ製鉄所の中で、上場企業のグループや構内専業の会社が同時に募集しています。比べられる前提で、訴求する軸と補う軸を分けます。</p>
+  <table class="mx" style="margin-top:12px;">
+    <thead><tr><th style="width:200px;">判断軸</th><th style="width:250px;">候補者が見ていること</th><th style="width:270px;">訴求方針</th><th>根拠として見せる事実</th></tr></thead>
+    <tbody>
+      <tr><th class="ax"><span class="num">1</span>収入</th><td class="s">月給の下限と上限、手当、賞与。今と比べて下がらないか</td><td class="pol">訴求軸にはしない。<br>数字を必ず出して、比較の土俵に上がる</td><td class="s">月給・想定年収・賞与（要確認）／技能手当（職務評価で月最大4万円）／家族手当<br><span class="src">※構内の競合は月給24〜35万円、想定年収400万円などを明記している</span></td></tr>
+      <tr><th class="ax"><span class="num">2</span>時間と休み</th><td class="s">家に帰れるか、拘束時間、休みが取れるか</td><td class="pol">構内中心で、帰りが読める仕事だと事実で言う</td><td class="s">構内・地場中心の運行（職種ごとに要確認）／転勤なし／有給取得率57%（2028年に65%目標）／1日の流れ（実時間）</td></tr>
+      <tr><th class="ax"><span class="num">3</span>会社の先行き</th><td class="s">仕事が途切れないか。下請けで元請け次第ではないか</td><td class="pol">「なくてはならない役割」だから安定、と認識を変える</td><td class="s">創業85年・同じ現場で60年以上／業務に合わせた特殊車両と自社整備／5事業で一業界に頼らない／「今日仕事がない、がない」（社員の声）</td></tr>
+    </tbody>
+  </table>
+  <div class="concl"><b>補足：</b>収入は競合に勝てるか分からないため訴求軸にしません。ただし数字を伏せると比較の段階で外されるので、<b>条件として明記し、2と3で補う</b>方針です。</div>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>06</b></div>
+</div>
+
+<!-- 07 マトリクス T2 -->
+<div class="slide">
+  <div class="no">07<span>意思決定マトリクス｜T2 未経験から始めたい人</span><span class="tag">仮説</span></div>
+  <h2>未経験の人は「育ててもらえるか」「続けられるか」「どんな人がいるか」で決める</h2>
+  <p class="lead">未経験の人にとって、製鉄所の構内や大型車両は「怖そう」「自分には無理そう」に見えます。社員インタビューでも、入社前の不安と入社後の実感の差がいちばん大きかったのはここでした。</p>
+  <table class="mx" style="margin-top:12px;">
+    <thead><tr><th style="width:200px;">判断軸</th><th style="width:250px;">候補者が見ていること</th><th style="width:270px;">訴求方針</th><th>根拠として見せる事実</th></tr></thead>
+    <tbody>
+      <tr><th class="ax"><span class="num">1</span>育ててもらえるか</th><td class="s">免許や経験がなくても始められるか。いつ一人前になれるか</td><td class="pol">未経験から任されるまでの道のりを、時間軸で見せる</td><td class="s">構内物流の未経験入社は約9割／安全教育、先輩の添乗、資格取得、独り立ちの順／資格取得支援（会社負担の範囲は要確認）</td></tr>
+      <tr><th class="ax"><span class="num">2</span>続けられるか</th><td class="s">仕事がなくならないか。体力的に続くか。長く働いている人がいるか</td><td class="pol">長く働く人が多いこと自体を、安心の証拠にする</td><td class="s">平均勤続10年超（掲載値は要確認）／毎日仕事がある安定（元大工の社員の声）／車両や機械を使う作業が中心</td></tr>
+      <tr><th class="ax"><span class="num">3</span>どんな人がいるか</th><td class="s">怖い人はいないか。新人が馴染めるか</td><td class="pol">「思っていたより温かい」を、本人の言葉で見せる</td><td class="s">新人を迎える風土が代々続く／朝礼の会話量が多い／社長・副社長が営業所に来て声をかける（いずれも社員の声）</td></tr>
+    </tbody>
+  </table>
+  <div class="concl"><b>補足：</b>構内の暑さや粉じん、二交代の職場があることは隠しません。FAQと募集要項で事実として書き、<b>それでも続いている理由（人と育成）</b>で補います。</div>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>07</b></div>
+</div>
+
+<!-- 08 競合の整理 -->
+<div class="slide">
+  <div class="no">08<span>競合の整理</span><span class="tag">仮説</span></div>
+  <h2>採用で比べられる相手と、事業で比べられる相手は違う</h2>
+  <p class="lead">8因子とポジショニングで使うのは「採用競合」です。候補者が求人サイトで同じ画面に並べて見る会社を想定しました。筆頭は、同じ千葉の製鉄所構内で募集している上場物流会社です。</p>
+  <div class="g2" style="margin-top:12px;grid-template-columns:1.25fr 1fr;">
+    <div>
+      <table>
+        <thead><tr><th colspan="2">採用競合（候補者が比べる会社）</th></tr></thead>
+        <tbody>
+          <tr><th style="width:150px;">構内の上場大手<br><span class="tag" style="margin:4px 0 0;">筆頭</span></th><td class="s">鴻池運輸（千葉成品営業所・JFE千葉構内）。想定年収・年間休日・有給取得日数まで求人に明記</td></tr>
+          <tr><th>構内専業の会社</th><td class="s">JFE構内の大型ドライバーを「公道走行なし」「有休消化率90%以上」などで募集する会社（ミズレック ほか）</td></tr>
+          <tr><th>タンクローリー専業</th><td class="s">川崎臨海部・市原で月給38〜45万円台を提示する会社。浮島のバルクは条件面で苦戦（10/22定例）</td></tr>
+          <tr><th>未経験者の比較先</th><td class="s">工場内作業・倉庫・派遣（時給1,500〜2,400円台）、タクシー・ルート配送</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <table>
+        <thead><tr><th colspan="2">事業競合（参考・今回は分析に使わない）</th></tr></thead>
+        <tbody>
+          <tr><th style="width:110px;">直接競合</th><td class="s">製鉄所の構内物流・環境整備を担う会社</td></tr>
+          <tr><th>類似モデル</th><td class="s">食品原料のバルク輸送、産廃の収集運搬</td></tr>
+          <tr><th>グループ内</th><td class="s">鉄鋼メーカー系の物流会社（取引先でもある）</td></tr>
+          <tr><th>パーキング</th><td class="s">羽田周辺の民間駐車場</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p class="src" style="margin-top:12px;">出典：Indeedに掲載中の求人（2026年12月2日時点で確認）、10/22・11/26の定例。競合の会社名は分析のための例示で、サイトには掲載しません。</p>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>08</b></div>
+</div>
+
+<!-- 09 8因子 千代田 -->
+<div class="slide">
+  <div class="no">09<span>8因子分析｜千代田興業</span><span class="tag">仮説</span></div>
+  <h2>強いのは「事業」と「風土」。条件は中身より、見せ方が弱い</h2>
+  <p class="lead">◎ 強い　○ やや強い　△ 弱い　× 劣る（候補者が競合と比べたときに勝てるか）。記号A〜Pは8因子の16項目です。</p>
+  <div class="f8">
+    <div class="fq"><div class="hd">目標<small>PHILOSOPHY</small></div>
+      <div class="fr"><div class="k">会社基盤</div><ul><li><b>A</b>創業85年。製鉄所構内で60年以上続く取引。一方で世の中の知名度は低く、社名から「怖い会社」と思われがち</li><li><b>B</b>従業員約170名。5事業で一業界に頼らない</li></ul><div class="r">○</div></div>
+      <div class="fr"><div class="k">理念戦略</div><ul><li><b>C</b>MVVを刷新（つなぐ）。社内への浸透はこれから</li><li><b>D</b>次世代への継承・若手採用・評価制度づくりに着手。外への発信はまだない</li></ul><div class="r">△</div></div>
+    </div>
+    <div class="fq"><div class="hd">人材<small>PEOPLE</small></div>
+      <div class="fr"><div class="k">組織風土</div><ul><li><b>I</b>新人を迎える風土が代々続く。「部活のよう」。朝礼の会話量が多い</li><li><b>J</b>現場の気づきを改善し、標準にする。一方で本社と現場の距離は課題</li></ul><div class="r">◎</div></div>
+      <div class="fr"><div class="k">人的資源</div><ul><li><b>K</b>現場上がりで人当たりの良い管理者。配車係が現場の潤滑油。平均勤続10年超</li><li><b>L</b>熟練の技術者と整備士。中間層は薄い</li></ul><div class="r">○</div></div>
+    </div>
+    <div class="fq"><div class="hd">活動<small>PROVISION</small></div>
+      <div class="fr"><div class="k">事業内容</div><ul><li><b>E</b>製鉄所・発電所・まちの清掃など、止められない現場を支える</li><li><b>F</b>業務に合わせた特殊車両と自社整備。改善を標準にする現場力</li></ul><div class="r">◎</div></div>
+      <div class="fr"><div class="k">仕事内容</div><ul><li><b>G</b>特殊車両を任される。お客様から直接お礼を言われる仕事も</li><li><b>H</b>構内物流は未経験入社が約9割。添乗OJTと資格支援。構内の暑さ・粉じんはある</li></ul><div class="r">○</div></div>
+    </div>
+    <div class="fq"><div class="hd">条件<small>PRIVILEGE</small></div>
+      <div class="fr"><div class="k">報酬体系</div><ul><li><b>M</b>給与水準は要確認。技能手当（月最大4万円）、家族手当</li><li><b>N</b>評価制度を設計中。「やった分だけ評価される」という社員の声。リファラル制度を改定予定</li></ul><div class="r">△</div></div>
+      <div class="fr"><div class="k">仕事環境</div><ul><li><b>O</b>転勤なし。有給取得率57%。年間休日は事業所で差がある</li><li><b>P</b>自社の整備工場、整理されたオフィス。川崎本社は駅からのアクセスが良い</li></ul><div class="r">○</div></div>
+    </div>
+  </div>
+  <p class="src">出典：社員インタビュー5名（2026年8月）、千葉視察（10/29）、定例（10/22・11/19・11/26）、求人原稿。数値は掲載前に要確認。</p>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>09</b></div>
+</div>
+
+<!-- 10 8因子 競合 -->
+<div class="slide">
+  <div class="no">10<span>8因子分析｜採用競合の筆頭（構内の上場大手）</span><span class="tag">仮説</span></div>
+  <h2>大手は「基盤」と「条件の見える化」で強い。「人」は求人から見えない</h2>
+  <p class="lead">鴻池運輸 千葉成品営業所（JFE千葉構内）の求人と公開情報から、同じ物差しで並べました。「要取材」は外から分からない項目です。</p>
+  <div class="f8">
+    <div class="fq"><div class="hd">目標<small>PHILOSOPHY</small></div>
+      <div class="fr"><div class="k">会社基盤</div><ul><li><b>A</b>明治創業の老舗。東証プライム上場で知名度が高い</li><li><b>B</b>全国規模。鉄鋼・食品・医療など構内請負を多角展開</li></ul><div class="r">◎</div></div>
+      <div class="fr"><div class="k">理念戦略</div><ul><li><b>C D</b>理念・中期計画を対外的に発信。現場への浸透は外からは分からない</li></ul><div class="r">○</div></div>
+    </div>
+    <div class="fq"><div class="hd">人材<small>PEOPLE</small></div>
+      <div class="fr"><div class="k">組織風土</div><ul><li><b>I J</b>求人からは読み取れない（要取材）</li></ul><div class="r lo">要取材</div></div>
+      <div class="fr"><div class="k">人的資源</div><ul><li><b>K L</b>求人からは読み取れない。拠点が多く、管理者との距離は千代田より遠いと推測</li></ul><div class="r lo">要取材</div></div>
+    </div>
+    <div class="fq"><div class="hd">活動<small>PROVISION</small></div>
+      <div class="fr"><div class="k">事業内容</div><ul><li><b>E F</b>製鉄所の操業を支える点は千代田と同じ。規模と領域の広さで上回る</li></ul><div class="r">○</div></div>
+      <div class="fr"><div class="k">仕事内容</div><ul><li><b>G H</b>操作室でのクレーン・ライン作業。「体力が必要な仕事ではない」と明記。無資格・未経験可</li></ul><div class="r">○</div></div>
+    </div>
+    <div class="fq"><div class="hd">条件<small>PRIVILEGE</small></div>
+      <div class="fr"><div class="k">報酬体系</div><ul><li><b>M N</b>想定年収400万円（経験者）、月給26.3〜35万円、賞与あり</li></ul><div class="r">○</div></div>
+      <div class="fr"><div class="k">仕事環境</div><ul><li><b>O P</b>年間休日 平均107日程度、有給 平均13.1日、残業 月15時間、6:40〜15:05の勤務例まで記載</li></ul><div class="r">○</div></div>
+    </div>
+  </div>
+  <p class="src">出典：Indeed掲載の求人（鴻池運輸 千葉成品営業所、2026年12月2日確認）、同社の公開情報。位置づけは仮置きで、取材や応募者の声で更新します。</p>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>10</b></div>
+</div>
+
+<!-- 11 データ反映 -->
+<div class="slide">
+  <div class="no">11<span>これまでのデータから分かったこと</span><span class="tag">データ反映</span></div>
+  <h2>見られているのに、応募の決め手がない</h2>
+  <p class="lead">9月からの採用活動と社員インタビューから分かったことを、集計値で整理しました。11/26の叩き（採用ポジショニングとメッセージ）から、3点を更新しています。</p>
+  <div class="g3" style="margin-top:12px;">
+    <div class="box f"><h3>求人は見られている</h3><p>無料媒体で2週間に約90ビュー、応募は0件。パーキングも閲覧はあるが応募なし。届いた応募は勤務地・年齢とも要件外だった。<br><span class="b">並んだときに選ばれていない</span></p></div>
+    <div class="box f"><h3>決まるときは早い</h3><p>人材紹介経由の20代が、役員の1回面接で入社を決めた。候補者は30〜40社に応募するため、最初に合格を出せることが強み。<br><span class="b">応募さえ来れば勝てる</span></p></div>
+    <div class="box f"><h3>入社前と後の差が大きい</h3><p>社員5名のうち複数が、入社前は「怖い人が多そう」「仕事が途切れないか」と感じ、入社後は「人が良い」「毎日仕事がある」と答えた。<br><span class="b">魅力が外に伝わっていない</span></p></div>
+  </div>
+  <table style="margin-top:14px;">
+    <thead><tr><th style="width:40px;">#</th><th style="width:330px;">11/26の叩き</th><th>今回の更新</th></tr></thead>
+    <tbody>
+      <tr><td class="c">1</td><td class="s">横軸を「無理なく長く続けられる働き方」にした</td><td class="s">休み・有給・年収は、構内の大手のほうが数字を出していて勝ちにくい。<span class="b">抜け出す軸は「人の近さと、育ててもらえる実感」</span>に変える</td></tr>
+      <tr><td class="c">2</td><td class="s">「安定」を訴求の柱の筆頭にした</td><td class="s">大手も安定は言える。安定は<span class="b">比較の土俵に上がるための並ぶ軸</span>とし、「下請け＝不安定」という誤解を解く入口に使う</td></tr>
+      <tr><td class="c">3</td><td class="s">給与・休日は「補強が必要」として後回し</td><td class="s">訴求軸にはしないが、<span class="b">数字を出さないと比較の段階で外される</span>。募集要項の必須項目として先に確定させる</td></tr>
+    </tbody>
+  </table>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>11</b></div>
+</div>
+
+<!-- 12 ポジショニングマップ -->
+<div class="slide">
+  <div class="no">12<span>ポジショニングマップ</span><span class="tag">仮説</span></div>
+  <h2>「安定」で並び、「人の近さ」で抜け出す</h2>
+  <p class="lead">縦軸は両方のターゲットが重視する「仕事の基盤の安定」、横軸は千代田だけが強く言える「人の近さと、育ててもらえる実感」です。</p>
+  <svg class="map" viewBox="0 0 600 470" width="600" height="470">
+    <rect x="330" y="10" width="260" height="190" fill="#1E3A5F" fill-opacity=".06"/>
+    <text x="580" y="190" font-size="11" fill="#1E3A5F" text-anchor="end" font-weight="700">千代田だけが立てる場所</text>
+    <line x1="40" y1="225" x2="590" y2="225" stroke="#D6DAE0" stroke-dasharray="4 4"/>
+    <line x1="315" y1="10" x2="315" y2="440" stroke="#D6DAE0" stroke-dasharray="4 4"/>
+    <line x1="40" y1="440" x2="585" y2="440" stroke="#1F2933" stroke-width="1.5"/><polygon points="585,435 595,440 585,445" fill="#1F2933"/>
+    <line x1="40" y1="440" x2="40" y2="18" stroke="#1F2933" stroke-width="1.5"/><polygon points="35,18 40,8 45,18" fill="#1F2933"/>
+    <text x="590" y="462" font-size="11.5" fill="#4B5563" text-anchor="end">人の近さ・育ててもらえる実感</text>
+    <text x="52" y="14" font-size="11.5" fill="#4B5563">仕事の基盤の安定</text>
+    <!-- Before -> After arrow -->
+    <line x1="238" y1="285" x2="488" y2="74" stroke="#C0392B" stroke-width="1.5"/>
+    <polygon points="497,66 484.6,70 491,77.6" fill="#C0392B"/>
+  </svg>
+  <div class="pt" style="left:330px;top:205px;"><i></i>構内の上場大手</div>
+  <div class="pt" style="left:340px;top:285px;"><i></i>構内専業の会社</div>
+  <div class="pt" style="left:180px;top:340px;"><i></i>長距離・地場の運送</div>
+  <div class="pt" style="left:290px;top:400px;"><i></i>タンクローリー専業<br>（高収入）</div>
+  <div class="pt" style="left:200px;top:540px;"><i></i>工場作業・派遣</div>
+  <div class="pt bf" style="left:312px;top:450px;"><i></i>Before｜千代田の今の認識</div>
+  <div class="pt af" style="left:600px;top:193px;">After｜目指す認識<i style="margin:4px auto 0;"></i></div>
+  <div class="side">
+    <div class="box"><h3>Before｜今の認識</h3><p>「興業」という社名と下請けの立場から、怖そうで、元請け次第の不安定な会社に見えている。求人も他社と同じ言葉で並んでいる。</p></div>
+    <div class="box"><h3>After｜目指す認識</h3><p>製鉄所になくてはならない役割を担う会社で、顔の見える先輩が未経験から育ててくれる。長く働く人が多いのはそのため。</p></div>
+    <div class="box"><h3>縦軸を動かす打ち手</h3><p>特殊車両と自社整備、60年続く現場、5事業を「なくてはならない理由」として見せる</p></div>
+    <div class="box"><h3>横軸を動かす打ち手</h3><p>CHIYODA WAYで先輩の顔と言葉を出す。未経験から任されるまでを時間軸で見せる。現場見学・同乗体験</p></div>
+  </div>
+  <p class="src" style="position:absolute;left:80px;bottom:30px;">※ 競合の位置は求人情報からの仮置きです。</p>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>12</b></div>
+</div>
+
+<!-- 13 メッセージ -->
+<div class="slide">
+  <div class="no">13<span>採用ブランドの核</span><span class="tag">叩き</span></div>
+  <h2>ポジショニングと、メッセージ案</h2>
+  <div class="stmt">現場で長く働きたい人にとって、千代田興業は、<b>なくてはならない現場</b>を、<b>顔の見える仲間</b>と支え続けられる会社です。<br>なぜなら、85年続く仕事の基盤と、新人を迎え入れ、技術をつないできた風土があるからです。</div>
+  <div class="msg">
+    <div class="mrow"><div class="n">A</div><div class="m">なくてはならない仕事を、<br>顔の見える仲間と。</div><p>並ぶ軸（安定）と抜け出す軸（人の近さ）を一文に入れた案。採用トップのKVの第一候補。「つなぐ」の世界観とも重なる。</p></div>
+    <div class="mrow"><div class="n">B</div><div class="m">未経験から、任されるまで。<br>隣には、いつも先輩がいる。</div><p>T2に向けて、育成と人を前に出す案。仕事を知るページの見出しや、未経験向けの求人原稿の冒頭に使う。</p></div>
+    <div class="mrow"><div class="n">C</div><div class="m">派手さより、<br>確実さを選ぶ人へ。</div><p>人物像をそのまま呼びかけにした案。価値観で引き寄せ、ミスマッチを減らす。募集要項の「求める人物像」で使用中。</p></div>
+  </div>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>13</b></div>
+</div>
+
+<!-- 14 情報設計 -->
+<div class="slide">
+  <div class="no">14<span>情報設計への反映</span></div>
+  <h2>採用サイトを「3つの理由」と「事実」で組み直す</h2>
+  <p class="lead">取るポジションの柱でサイトを束ね、トップに「千代田を選ぶ3つの理由」を置いて各ページへ散らします。条件は理由ではなく事実として、募集要項と環境を知るで出します。</p>
+  <div class="g3" style="margin-top:12px;">
+    <div class="box"><span class="lab">理由 1</span><h3>なくてはならない仕事</h3><p>止められない現場、特殊車両と自社整備、60年続く取引、5事業<br><span class="b">会社を知る／仕事を知る</span></p></div>
+    <div class="box"><span class="lab">理由 2</span><h3>顔の見える仲間</h3><p>新人を迎える風土、現場上がりの管理者、平均勤続10年超<br><span class="b">人を知る（CHIYODA WAY）</span></p></div>
+    <div class="box"><span class="lab">理由 3</span><h3>未経験から任されるまで</h3><p>安全教育・添乗・資格取得・独り立ち、未経験入社約9割<br><span class="b">仕事を知る／環境を知る</span></p></div>
+  </div>
+  <table style="margin-top:12px;">
+    <thead><tr><th style="width:170px;">ページ・セクション</th><th>WFに反映すること</th></tr></thead>
+    <tbody>
+      <tr><th>採用トップ</th><td class="s">KVにメッセージ案Aを置く。KV直下に「THREE REASONS」を新設し、会社を知る・仕事を知る・人を知るの順番をこの3つに合わせる</td></tr>
+      <tr><th>募集要項</th><td class="s">月給・想定年収・勤務時間・休日・有給を職種ごとに必ず数字で出す（◯の仮置きを解消する）。「長距離なし」「転勤なし」などはタグで先に見せる</td></tr>
+      <tr><th>人を知る</th><td class="s">撮影日の取材で、記事ごとに引き出す因子を決める（例：構内ドライバー＝I 開放的風土、未経験入社の若手＝H 成長実感、整備士＝F 競争優位）</td></tr>
+      <tr><th>よくある質問</th><td class="s">「怖い人はいませんか」「仕事がなくなることはありませんか」など、入社前の不安にそのまま答える問いを追加</td></tr>
+    </tbody>
+  </table>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>14</b></div>
+</div>
+
+<!-- 15 次に確かめること -->
+<div class="slide">
+  <div class="no">15<span>次に確かめること</span></div>
+  <h2>撮影日の取材と、次回定例で確かめたいこと</h2>
+  <p class="lead">ここが固まると、メッセージA案をKVで言い切れるか、募集要項の数字で比較に勝てるかが決まります。</p>
+  <div class="g3" style="margin-top:16px;">
+    <div class="box"><h3>ターゲット</h3><ul><li>直近の入社者は、前職で何をしていて、なぜ千代田を選んだか</li><li>辞めた人は、何が合わなかったか</li><li>T1とT2、どちらを先に厚く採りたいか（事業部ごと）</li></ul></div>
+    <div class="box"><h3>選考と競合</h3><ul><li>応募者・内定者が、ほかにどの会社を受けていたか</li><li>内定辞退があれば、その理由</li><li>面接で「入社を決めた一言」は何だったか</li></ul></div>
+    <div class="box"><h3>事実の確認</h3><ul><li>職種ごとの月給・想定年収・勤務時間・休日</li><li>長距離・夜勤の有無（職種別）</li><li>平均勤続年数・未経験入社率・有給取得率の掲載値</li><li>資格取得支援で会社が負担する範囲</li></ul></div>
+  </div>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>15</b></div>
+</div>
+
+<!-- 16 ご提供いただきたい情報 -->
+<div class="slide">
+  <div class="no">16<span>ご提供いただきたい情報</span></div>
+  <h2>ご提供いただきたい情報</h2>
+  <p class="lead">まとまった資料がなければ、箇条書きや口頭でも構いません。受け取ったものから「済」に更新します。</p>
+  <table style="margin-top:12px;">
+    <thead><tr><th style="width:110px;">用途</th><th style="width:300px;">内容</th><th>使いみち</th><th style="width:80px;">状況</th></tr></thead>
+    <tbody>
+      <tr><th>分析</th><td>職種ごとの求人票と、要件の背景</td><td class="s">意思決定マトリクスの根拠、募集要項</td><td class="c" style="font-size:12px;">一部済</td></tr>
+      <tr><th>分析</th><td>選考の状況（応募〜入社の件数、経路）</td><td class="s">データ反映ページの更新</td><td class="c" style="font-size:12px;">一部済</td></tr>
+      <tr><th>分析</th><td>入社の決め手・辞退や退職の理由</td><td class="s">判断軸の入れ替え、FAQ</td><td class="c lo" style="font-size:12px;color:#9aa3ad;">未</td></tr>
+      <tr><th>分析</th><td>比べられている会社（面接で聞いた範囲で）</td><td class="s">採用競合の確定、8因子の更新</td><td class="c lo" style="font-size:12px;color:#9aa3ad;">未</td></tr>
+      <tr><th>分析</th><td>給与・手当・休日・有給・勤続などの数字</td><td class="s">募集要項、環境を知る（数字で見る）</td><td class="c" style="font-size:12px;">一部済</td></tr>
+      <tr><th>情報設計</th><td>掲載できない情報（取引先名・拠点・数字）</td><td class="s">サイト全体の表現ルール</td><td class="c" style="font-size:12px;">一部済</td></tr>
+      <tr><th>情報設計</th><td>取材にご協力いただける社員（撮影日）</td><td class="s">人を知る（CHIYODA WAY）の記事</td><td class="c lo" style="font-size:12px;color:#9aa3ad;">未</td></tr>
+    </tbody>
+  </table>
+  <div class="foot">採用ブランド設計（仮説 v1）<b>16</b></div>
+</div>
+
+</body>
+</html>
