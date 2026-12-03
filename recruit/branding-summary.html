@@ -23,10 +23,11 @@ h2{font-size:28px;font-weight:700;letter-spacing:.03em;line-height:1.45;margin-b
 .cover .meta{position:absolute;left:84px;bottom:56px;font-size:12px;color:#c9d3df;letter-spacing:.08em;}
 /* summary rows */
 .sum{margin-top:30px;border-top:1px solid var(--ink);}
-.sum .r{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline;}
+.sum .r{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline;}
 .sum .k{font-size:14px;font-weight:700;color:var(--navy2);letter-spacing:.06em;}
 .sum .k small{display:block;font-size:12px;color:var(--gray);font-weight:400;margin-top:4px;letter-spacing:0;}
 .sum .v{font-size:22px;font-weight:700;line-height:1.6;}
+.sum .v.pending{color:var(--gray);}
 .sum .v small{display:block;font-size:14px;font-weight:400;color:var(--sec);margin-top:6px;line-height:1.8;}
 /* two boxes with arrow */
 .flow{display:grid;grid-template-columns:1fr 64px 1fr;align-items:stretch;margin-top:34px;}
@@ -83,6 +84,9 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
 .nx div{border-top:2px solid var(--navy2);padding-top:14px;}
 .nx h3{font-size:18px;margin-bottom:10px;}
 .nx li{font-size:14.5px;line-height:1.8;list-style:none;padding:6px 0;border-bottom:1px solid var(--line);}
+.pend{margin-top:40px;background:var(--card);padding:60px 48px;text-align:center;}
+.pend .t{font-size:22px;font-weight:700;color:var(--gray);letter-spacing:.2em;}
+.pend p{font-size:15px;color:var(--sec);margin-top:14px;line-height:1.8;}
 </style>
 </head>
 <body>
@@ -97,20 +101,21 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
   <div class="no">00<span>まとめ</span></div>
   <h2>この資料で伝えたいこと</h2>
   <div class="sum">
-    <div class="r"><div class="k">誰に<small>ターゲット</small></div><div class="v">成長したい、強くなりたい20〜40歳<small>大手の運送・清掃・駐車場の会社にも興味を持っている人に合わせてつくれば、ほかの人にも届きます。</small></div></div>
-    <div class="r"><div class="k">何で選ばれるか<small>ポジション</small></div><div class="v">会社と条件の安心感で大手に見劣りせず、<br>「ここにしかない仕事」と「顔の見える仲間」で選ばれる</div></div>
-    <div class="r"><div class="k">どう伝えるか<small>メッセージ</small></div><div class="v">積み重ねた日々が、強さになる。<small>成長できること、技術と資格が身につくこと、給与や休みの数字を、採用サイトの最初に見せます。</small></div></div>
+    <div class="r"><div class="k">採用サイトの主題<small>何を目指すか</small></div><div class="v">大手（知名度が高く、印象の良い会社）に負けず、<br>千代田にも興味を持ってもらえるか</div></div>
+    <div class="r"><div class="k">誰に<small>ターゲット</small></div><div class="v">成長したい20〜40代</div></div>
+    <div class="r"><div class="k">何で選ばれるか<small>ポジション</small></div><div class="v pending">設計中<small>次回ご提案します</small></div></div>
+    <div class="r"><div class="k">どう伝えるか<small>メッセージ</small></div><div class="v pending">設計中<small>次回ご提案します</small></div></div>
   </div>
   <div class="foot">採用ブランド設計（まとめ）<b>01</b></div>
 </div>
 
 <div class="slide">
   <div class="no">01<span>採用サイトの役割</span></div>
-  <h2>採用サイトで興味を持ってもらい、面接で口説く</h2>
-  <p class="lead">サイトにすべてを載せる必要はありません。サイトは「話を聞いてみたい」と思ってもらうところまで、その先は面接とフォローで決めます。</p>
+  <h2>採用サイトは、大手に負けず興味を持ってもらえるか</h2>
+  <p class="lead">候補者は、知名度が高く印象の良い大手と千代田を並べて見ています。サイトは大手に負けずに「話を聞いてみたい」と思ってもらうところまで、その先は面接とフォローで決めます。</p>
   <div class="flow">
     <div class="b"><div class="t">採用サイト</div><h3>興味を持ってもらう</h3><ul>
-      <li>相手は、何社も比べている大勢</li><li>誰にでも共通する魅力と、給与・休み・勤務地の事実</li><li>ゴールは、面接・見学に来てもらうこと</li></ul></div>
+      <li>相手は、大手も含めて何社も比べている大勢</li><li>誰にでも共通する魅力と、給与・休み・勤務地の事実</li><li>ゴールは、面接・見学に来てもらうこと</li></ul></div>
     <div class="ar"><svg width="40" height="24" viewBox="0 0 40 24"><line x1="0" y1="12" x2="28" y2="12" stroke="#1E3A5F" stroke-width="2"/><polygon points="28,4 40,12 28,20" fill="#1E3A5F"/></svg></div>
     <div class="b dark"><div class="t">面接・フォロー</div><h3>一人ひとりを口説く</h3><ul>
       <li>相手は、目の前の一人</li><li>その人の不安や迷いに合わせて、刺さる理由を選ぶ</li><li>ゴールは、他社より先に入社を決めてもらうこと</li></ul></div>
@@ -120,8 +125,8 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
 
 <div class="slide">
   <div class="no">02<span>ターゲット</span></div>
-  <h2>強くなりたい20〜40歳。大手にも興味を持っている人</h2>
-  <div class="center"><div class="t">中心に置く人</div><div class="m">仲間と頑張り、積み重ねて確実に強くなりたい人</div><div class="s">楽に稼ぐことより、頼られる自分になることに価値を感じる。万一のときも食べていける技術と資格がほしい。</div></div>
+  <h2>ターゲットは、成長したい20〜40代</h2>
+  <div class="center"><div class="t">中心に置く人</div><div class="m">成長したい20〜40代</div><div class="s">大手の運送・清掃・駐車場の会社にも興味を持っている人。仕事を通じて技術と資格を身につけ、頼られる自分になりたい。</div></div>
   <div class="g3">
     <div class="c3"><h3>運転する</h3><dl><dt>千代田の仕事</dt><dd>構内物流・バルク・産業廃棄物のドライバー</dd><dt>比べている大手</dt><dd>ヤマト運輸、佐川急便、山九 など</dd></dl></div>
     <div class="c3"><h3>現場を整える</h3><dl><dt>千代田の仕事</dt><dd>環境整備・現場作業スタッフ</dd><dt>比べている大手</dt><dd>管清工業、ダスキン など</dd></dl></div>
@@ -148,27 +153,15 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
 
 <div class="slide">
   <div class="no">04<span>目指すポジション</span></div>
-  <h2>「知らない地場の一社」から「きちんとしていて、仕事と人が良い会社」へ</h2>
-  <div class="flow">
-    <div class="b"><div class="t">今の見られ方</div><h3>名前を知らない地場の一社</h3><ul>
-      <li>大手と並ぶと、比べる前に外されている</li><li>社名から「怖そう」と思われがち</li><li>求人は見られているが、応募の決め手がない</li></ul></div>
-    <div class="ar"><svg width="40" height="24" viewBox="0 0 40 24"><line x1="0" y1="12" x2="28" y2="12" stroke="#1E3A5F" stroke-width="2"/><polygon points="28,4 40,12 28,20" fill="#1E3A5F"/></svg></div>
-    <div class="b dark"><div class="t">目指す見られ方</div><h3>仕事も条件もきちんとしていて、<br>仲間と強くなれる会社</h3><ul>
-      <li>ここでしか乗れない車両、止められない現場がある</li><li>顔の見える先輩が育ててくれる</li><li>給与や休みが数字でわかり、安心して比べられる</li></ul></div>
-  </div>
-  <p class="note"><b>大手を上回る必要はありません。</b>安心感は大手に見劣りしない水準まで、差は「仕事」と「仲間」でつけます。</p>
+  <h2>目指すポジション</h2>
+  <div class="pend"><div class="t">設計中</div><p>ターゲットと大手との比較をもとに、千代田が何で選ばれるかを設計しています。次回ご提案します。</p></div>
   <div class="foot">採用ブランド設計（まとめ）<b>05</b></div>
 </div>
 
 <div class="slide">
   <div class="no">05<span>メッセージ</span></div>
   <h2>採用サイトのメインメッセージ</h2>
-  <div class="stmt">千代田興業は、<b>なくてはならない仕事</b>を、<b>顔の見える仲間</b>と続けながら、<b>確実に強くなれる</b>会社です。</div>
-  <div class="kv">
-    <div class="k"><div class="t">案1</div><div class="m">積み重ねた日々が、<br>強さになる。</div><p>どうやって強くなるかを言う。先輩の隣で覚え、一台を任され、教える側へ。</p></div>
-    <div class="k"><div class="t">案2</div><div class="m">家族を、現場を、<br>支えられる人になる。</div><p>何者になれるかを言う。ビジョン「家族が安心できる会社」と対になる。</p></div>
-  </div>
-  <p class="sub">ほかの候補<b>仲間と大きな仕事を。</b>／<b>背中を預けられる仲間と。</b></p>
+  <div class="pend"><div class="t">設計中</div><p>ポジションに合わせて、採用サイトの最初に置く言葉を設計しています。次回ご提案します。</p></div>
   <div class="foot">採用ブランド設計（まとめ）<b>06</b></div>
 </div>
 
@@ -179,7 +172,7 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
     <thead><tr><th></th><th>A案｜王道<small>recruit/index-wf.html</small></th><th>B案｜尖らせた案<small>recruit/index-b-wf.html</small></th></tr></thead>
     <tbody>
       <tr><th>考え方</th><td>コーポレートサイトの「つなぐ」を引き継ぎ、会社・仕事・人・環境を順に案内する</td><td>成長できること、技術が身につくこと、条件の数字を最初に見せる</td></tr>
-      <tr><th>最初に見せるもの</th><td>先人の技術と想いを、次の世代へ。</td><td>メインメッセージ＋休日・月給・未経験入社率などの数字</td></tr>
+      <tr><th>最初に見せるもの</th><td>先人の技術と想いを、次の世代へ。</td><td>メインメッセージ（設計中）＋休日・月給・未経験入社率などの数字</td></tr>
       <tr><th>特徴</th><td>募集中の職種、会社・仕事・人・環境を知る、技術と資格</td><td>成長と再現性、3つの入口（運転する・現場を整える・お客様を迎える）、未経験からの道のりと報酬</td></tr>
       <tr><th>向いている場合</th><td>コーポレートとの一体感を優先する。数字をまだ出しきれない</td><td>応募と面接の数を優先する。給与・休日の数字を出せる</td></tr>
     </tbody>
