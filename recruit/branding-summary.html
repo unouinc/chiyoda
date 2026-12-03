@@ -92,6 +92,16 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
 .dai .t{font-size:14px;font-weight:700;color:var(--navy2);letter-spacing:.06em;grid-row:1 / 3;padding-top:4px;}
 .dai .row{display:flex;align-items:center;gap:16px;font-size:19px;}
 .dai p{font-size:13.5px;color:var(--sec);line-height:1.8;margin-top:6px;}
+.dwrap{display:grid;grid-template-columns:440px 1fr;gap:44px;align-items:center;margin-top:14px;}
+.dwrap .dai{margin-top:0;}
+.dwrap .dai .d{grid-template-columns:1fr;padding:14px 0;}
+.dwrap .dai .t{grid-row:auto;font-size:12px;padding:0 0 4px;}
+.dwrap .dai .row{font-size:16px;gap:10px;flex-wrap:wrap;}
+.dwrap .dai p{font-size:12.5px;line-height:1.7;}
+.big{display:flex;flex-direction:column;justify-content:center;height:100%;}
+.big .pre{font-size:18px;color:var(--gray);letter-spacing:.1em;}
+.big .m{font-size:52px;font-weight:700;line-height:1.5;margin-top:14px;letter-spacing:.03em;}
+.big .s{font-size:17px;color:var(--sec);line-height:1.9;margin-top:26px;max-width:900px;}
 </style>
 </head>
 <body>
@@ -143,13 +153,36 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
 <div class="slide">
   <div class="no">03<span>ターゲットの考え方</span></div>
   <h2>いちばん基準の高い人に合わせれば、幅広い人に届く</h2>
-  <p class="lead">事業が5つあり、拠点も川崎・千葉・君津・柏・羽田と分かれているため、来てほしい人は一通りではありません。<br>全員に合わせるのではなく、いちばん基準の高い人に合わせてつくります。大は小を兼ねる、という考え方です。</p>
+  <p class="lead">事業が5つあり、拠点も分かれているため、来てほしい人は一通りではありません。全員に合わせるのではなく、いちばん基準の高い人に合わせてつくります。大は小を兼ねる、という考え方です。</p>
+  <div class="dwrap">
+    <div class="dfig"><svg width="440" height="440" viewBox="0 0 440 440" font-family="Noto Sans JP, sans-serif">
+      <circle cx="220" cy="220" r="214" fill="#F5F6F8" stroke="#D6DAE0"/>
+      <circle cx="220" cy="236" r="150" fill="#E6EAEF" stroke="#D6DAE0"/>
+      <circle cx="220" cy="252" r="88" fill="#fff" stroke="#1E3A5F" stroke-width="2"/>
+      <text x="220" y="40" text-anchor="middle" font-size="12" fill="#6B7280">結果として届く人</text>
+      <text x="220" y="62" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2933">50代以上・条件や通勤で選ぶ人</text>
+      <text x="220" y="112" text-anchor="middle" font-size="12" fill="#6B7280">あわせて届く人</text>
+      <text x="220" y="134" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2933">地場の同業と比べている人</text>
+      <text x="220" y="232" text-anchor="middle" font-size="11" fill="#6B7280">サイトの設計基準</text>
+      <text x="220" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#1E3A5F">成長したい20〜40代</text>
+      <text x="220" y="278" text-anchor="middle" font-size="12" fill="#1F2933">大手と比べている人</text>
+    </svg></div>
   <div class="dai">
     <div class="d"><div class="t">年代</div><div class="row"><b>20〜40代に届く内容は</b><svg width="34" height="20" viewBox="0 0 34 20"><line x1="0" y1="10" x2="22" y2="10" stroke="#1E3A5F" stroke-width="2"/><polygon points="22,3 34,10 22,17" fill="#1E3A5F"/></svg><b>50代以上にも届く</b></div><p>成長できること、技術と資格が身につくことは、年代を問わず魅力になります。逆に、ベテラン向けの内容だけでは若手に届きません。</p></div>
     <div class="d"><div class="t">会社を選ぶ基準</div><div class="row"><b>大手と比べている人に届く内容は</b><svg width="34" height="20" viewBox="0 0 34 20"><line x1="0" y1="10" x2="22" y2="10" stroke="#1E3A5F" stroke-width="2"/><polygon points="22,3 34,10 22,17" fill="#1E3A5F"/></svg><b>条件や通勤で選ぶ人にも届く</b></div><p>何社も見比べて選ぶ人が納得する情報の量と質があれば、勤務地や条件で探している人にも十分に伝わります。</p></div>
     <div class="d"><div class="t">事業・拠点</div><div class="row"><b>会社としての魅力を一本にまとめれば</b><svg width="34" height="20" viewBox="0 0 34 20"><line x1="0" y1="10" x2="22" y2="10" stroke="#1E3A5F" stroke-width="2"/><polygon points="22,3 34,10 22,17" fill="#1E3A5F"/></svg><b>どの事業・拠点の採用にも使える</b></div><p>事業ごとの違いは、仕事紹介と募集要項で伝えます。候補者一人ひとりに合わせた話は、面接で行います。</p></div>
   </div>
+  </div>
   <div class="foot">採用ブランド設計（まとめ）<b>04</b></div>
+</div>
+
+<div class="slide">
+  <div class="big">
+    <div class="pre">つまり、採用サイトのテーマは</div>
+    <div class="m">大手をひっくり返せるか。</div>
+    <div class="s">知名度が高く、印象の良い大手を見ている人に、「千代田のほうが良さそうだ」と思ってもらえるか。<br>採用サイトの構成も、写真も、言葉も、この一点に向けてつくります。</div>
+  </div>
+  <div class="foot">採用ブランド設計（まとめ）<b>05</b></div>
 </div>
 
 <div class="slide">
@@ -165,21 +198,21 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
       <div class="it"><b>条件の見える化</b><span>大手は年収例・休日を数字で出している。同じ細かさで出す</span></div>
       <div class="it"><b>第一印象</b><span>写真とデザインの質で「きちんとした会社」と伝える</span></div></div>
   </div>
-  <div class="foot">採用ブランド設計（まとめ）<b>05</b></div>
+  <div class="foot">採用ブランド設計（まとめ）<b>06</b></div>
 </div>
 
 <div class="slide">
   <div class="no">05<span>目指すポジション</span></div>
   <h2>目指すポジション</h2>
   <div class="pend"><div class="t">設計中</div><p>ターゲットと大手との比較をもとに、千代田が何で選ばれるかを設計しています。次回ご提案します。</p></div>
-  <div class="foot">採用ブランド設計（まとめ）<b>06</b></div>
+  <div class="foot">採用ブランド設計（まとめ）<b>07</b></div>
 </div>
 
 <div class="slide">
   <div class="no">06<span>メッセージ</span></div>
   <h2>採用サイトのメインメッセージ</h2>
   <div class="pend"><div class="t">設計中</div><p>ポジションに合わせて、採用サイトの最初に置く言葉を設計しています。次回ご提案します。</p></div>
-  <div class="foot">採用ブランド設計（まとめ）<b>07</b></div>
+  <div class="foot">採用ブランド設計（まとめ）<b>08</b></div>
 </div>
 
 <div class="slide">
@@ -195,7 +228,7 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
     </tbody>
   </table>
   <p class="note">A案の世界観に、B案の「成長」と「数字」だけを取り入れる折衷もできます。</p>
-  <div class="foot">採用ブランド設計（まとめ）<b>08</b></div>
+  <div class="foot">採用ブランド設計（まとめ）<b>09</b></div>
 </div>
 
 <div class="slide">
@@ -206,7 +239,7 @@ tbody th{width:170px;color:var(--gray);font-size:13px;font-weight:700;background
     <div><h3>載せる数字</h3><ul><li>職種ごとの月給・年収例・勤務時間</li><li>年間休日・有給取得率・平均勤続年数</li><li>資格取得の支援と、取得者数</li></ul></div>
     <div><h3>優先と取材</h3><ul><li>3つの仕事のうち、どこを先に厚く採りたいか</li><li>取材にご協力いただける社員（撮影日）</li><li>大手の社名を資料に出してよいか</li></ul></div>
   </div>
-  <div class="foot">採用ブランド設計（まとめ）<b>09</b></div>
+  <div class="foot">採用ブランド設計（まとめ）<b>10</b></div>
 </div>
 
 </body>
